@@ -30,4 +30,4 @@ A 5-layer Apex-Ultra V8 scalper for the 4h BTC race: anti-chop filter, trend + p
 
 ## Grade-local (dev window, driver process)
 
-- Net PnL **+$0.00**, 0 trades — grade not yet run.
+- Net PnL **+$11.643639**, 23 trades, win rate 9.09%, max drawdown 0.76%, 0 rejected, fee $2.377140 (2x fees: +$9.263662). Guardrails met. L1 regrade reproduced byte for byte.
